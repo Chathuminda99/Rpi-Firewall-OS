@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Logs
+*.log
+/var/log/rpi-fw.log
+
+# System
+.DS_Store
+.idea/
+.vscode/
+
+# Config (Secrets/Local)
+*.local.conf
+auth.json
